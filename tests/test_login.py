@@ -1,5 +1,5 @@
 import pytest
-from data.test_data import TestData  # Исправленный импорт
+from data.test_data import TestData
 
 class TestLogin:
     

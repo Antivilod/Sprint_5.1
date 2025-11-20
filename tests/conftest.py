@@ -4,6 +4,8 @@ from selenium.webdriver.chrome.service import Service
 from selenium.webdriver.chrome.options import Options
 from webdriver_manager.chrome import ChromeDriverManager
 from data.urls import Urls
+from pages.login_page import LoginPage 
+from pages.profile_page import ProfilePage 
 
 
 @pytest.fixture
@@ -26,11 +28,9 @@ def driver():
 
 @pytest.fixture
 def login_page(driver):
-    from pages.login_page import LoginPage
     return LoginPage(driver)
 
 
 @pytest.fixture
 def profile_page(driver):
-    from pages.profile_page import ProfilePage
-    return ProfilePage(driver)
+    return ProfilePage(driver) 
