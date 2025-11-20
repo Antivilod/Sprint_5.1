@@ -1,0 +1,3 @@
+from .base_page_locators import BasePageLocators
+from .login_page_locators import LoginPageLocators
+from .profile_page_locators import ProfilePageLocators
